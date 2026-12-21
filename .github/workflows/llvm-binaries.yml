@@ -130,7 +130,7 @@ jobs:
             arch: arm64
             runner: windows-11-arm
 
-    runs-on: ${{ matrix.runner }}
+    runs-on: ubuntu-24.04
 
     env:
       PACKAGE_NAME: llvm-${{ github.event.inputs.llvm_version }}-${{ matrix.triple_cpu }}-${{ matrix.triple_suffix }}-${{ matrix.configuration }}
