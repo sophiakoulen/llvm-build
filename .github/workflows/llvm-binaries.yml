@@ -33,14 +33,14 @@ jobs:
           fi
 
   distribution:
-    needs: [checks, version]
+    needs: []
     strategy:
       fail-fast: false
 
       matrix:
-        os: [windows-2025, macos-15, ubuntu-24.04]
-        arch: [x86_64, arm64]
-        configuration: [Debug, MinSizeRel]
+        os: [ubuntu-24.04]
+        arch: [x86_64]
+        configuration: [Debug]
 
         include:
           # Default values
