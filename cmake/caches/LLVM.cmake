@@ -83,7 +83,6 @@ set(HYLO_LLVM_DISTRIBUTION_LIBRARIES
   LLVMBitWriter
   LLVMBitstreamReader
   LLVMCFGuard
-  LLVMCGData
   LLVMCodeGen
   LLVMCodeGenTypes
   LLVMCore
@@ -91,15 +90,11 @@ set(HYLO_LLVM_DISTRIBUTION_LIBRARIES
   LLVMDebugInfoBTF
   LLVMDebugInfoCodeView
   LLVMDebugInfoDWARF
-  LLVMDebugInfoDWARFLowLevel
   LLVMDebugInfoGSYM
   LLVMDebugInfoMSF
   LLVMDebugInfoPDB
   LLVMDemangle
-  LLVMFrontendAtomic
-  LLVMFrontendDirective
   LLVMFrontendHLSL
-  LLVMFrontendOffloading
   LLVMFrontendOpenMP
   LLVMGlobalISel
   LLVMHexagonAsmParser
@@ -107,7 +102,6 @@ set(HYLO_LLVM_DISTRIBUTION_LIBRARIES
   LLVMHexagonDesc
   LLVMHexagonDisassembler
   LLVMHexagonInfo
-  LLVMHipStdPar
   LLVMIRPrinter
   LLVMIRReader
   LLVMInstCombine
@@ -158,11 +152,6 @@ set(HYLO_LLVM_DISTRIBUTION_LIBRARIES
   LLVMRISCVInfo
   LLVMRISCVTargetMCA
   LLVMRemarks
-  LLVMSPIRVAnalysis
-  LLVMSPIRVCodeGen
-  LLVMSPIRVDesc
-  LLVMSPIRVInfo
-  LLVMSandboxIR
   LLVMScalarOpts
   LLVMSelectionDAG
   LLVMSparcAsmParser
